@@ -10,6 +10,7 @@ To install django-usertools, follow these steps:
 More information
 ----------------
 
+*   [Admin password reset](https://github.com/etianen/django-usertools/wiki/password-reset)
 *   [Management commands](https://github.com/etianen/django-usertools/wiki/management-commands)
 *   [Template tags](https://github.com/etianen/django-usertools/wiki/template-tags)
 *   [Optional migrations](https://github.com/etianen/django-usertools/wiki/optional-migrations)
