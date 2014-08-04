@@ -1,4 +1,4 @@
-django-usertools provides an optional password reset workflow for the admin site. This allows admin users to reset forgotten passwords without the help of another administrator.
+django-usertools provides an optional password reset feature for the admin site. This allows admin users to reset forgotten passwords without the help of another administrator.
 
 ## Enabling the feature
 
