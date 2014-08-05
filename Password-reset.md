@@ -5,7 +5,7 @@ django-usertools provides an optional password reset feature for the admin site.
 Add the following line to your `urls.py` file. This should should go above any other Django admin URLs in your urlconf:
 
 ``` python
-# Password reset.
+# Admin password reset.
 url(r"admin/", include("usertools.urls")),
 ```
 
