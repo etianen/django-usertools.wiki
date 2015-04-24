@@ -12,5 +12,4 @@ More information
 
 *   [Management commands](https://github.com/etianen/django-usertools/wiki/management-commands)
 *   [Template tags](https://github.com/etianen/django-usertools/wiki/template-tags)
-*   [Optional migrations](https://github.com/etianen/django-usertools/wiki/optional-migrations)
 *   [Optional admin password reset feature](https://github.com/etianen/django-usertools/wiki/password-reset)
